@@ -1,0 +1,14 @@
+{
+  "name": "qikify",
+  "description": "Claude plugins for Qikify apps.",
+  "owner": {
+    "name": "Qikify"
+  },
+  "plugins": [
+    {
+      "name": "qikify-checkout",
+      "source": "./plugins/qikify-checkout",
+      "description": "Run, fix and grow your Shopify checkout with Qikify Checkout Customizer."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "qikify-checkout",
+  "displayName": "Qikify Checkout Customizer",
+  "version": "1.4.1",
+  "description": "Run, fix and grow your Shopify checkout with Qikify Checkout Customizer: setup health score, troubleshooting, weekly problem scan, upsell and threshold recommendations, sales campaigns, payment and shipping rules, brand sync, B2B setup and a starter pack. Combines Qikify checkout data with Shopify store data.",
+  "author": {
+    "name": "Qikify"
+  },
+  "homepage": "https://qikify.com/pages/checkout-plus",
+  "repository": "https://github.com/ownego/qikify-checkout-customizer-skills",
+  "documentationUrl": "https://help.qikify.com/en/article/connect-qikify-checkout-customizer-to-ai-assistants-mcp-dhfkub",
+  "supportUrl": "https://help.qikify.com/en/category/qikify-checkout-plus-ds450e/",
+  "privacyPolicyUrl": "https://qikify.com/pages/privacy-policy",
+  "license": "MIT"
+}
